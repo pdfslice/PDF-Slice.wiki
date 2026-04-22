@@ -1,1 +1,0 @@
-PDF Slice helps you Merge PDF, Compress PDF, Split PDF, and Edit PDF online. Easy-to-use tool for fast and secure PDF management without any software.
