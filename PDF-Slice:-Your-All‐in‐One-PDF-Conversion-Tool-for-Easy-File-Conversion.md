@@ -1,12 +1,12 @@
 PDF files are one of the most popular document formats because they keep the same layout on every device. Whether you're sharing assignments, business reports, presentations, or personal documents, PDFs make it easy to maintain formatting. However, editing or converting PDF files into other formats can sometimes be challenging.
 That's where [PDF Slice](https://pdfslice.com/) comes in. It is an all-in-one online PDF conversion platform that lets you convert files quickly without installing any software. Whether you need a PDF to Word Converter, want to Convert PDF to PPT, or need HTML to PDF, PDF Slice makes the entire process simple and hassle-free.
 
-## **Why Use an Online PDF Conversion Tool?**
+## Why Use an Online PDF Conversion Tool?
 
 There are many situations where converting files becomes necessary. You may need to edit a PDF in MS Word, turn a PPT into a PDF for sharing, convert an Excel sheet into PDF, or extract text from a document.
 Using an online PDF converter saves time because everything works directly in your web browser. You can access the tools from your desktop, laptop, tablet, or smartphone, making document conversion convenient anytime and anywhere.
 
-## **Explore All PDF Conversion Tools Available on PDF Slice **
+## Explore All PDF Conversion Tools Available on PDF Slice
 
 PDF Slice provides a complete collection of PDF conversion tools designed to make document management easier while maintaining the quality and formatting of your files.
 
@@ -40,11 +40,12 @@ Use [Excel to PDF](https://pdfslice.com/excel-to-pdf) to convert spreadsheets in
 **X) PDF to Text**
 The [PDF to Text](https://pdfslice.com/pdf-to-txt) tool quickly extracts text from PDF files, allowing you to copy, edit, and reuse the content without manually typing everything again.
 
-## **Why Choose PDF Slice?**
+## Why Choose PDF Slice?
 
 PDF Slice brings together all the essential [PDF conversion tools](https://pdfslice.com/) in one place, so you don't have to switch between multiple websites for different file formats.
 
 **Benefits of using PDF Slice**:
+
 Fast and easy online file conversion
 No software installation required
 Works on desktop, mobile, and tablet
